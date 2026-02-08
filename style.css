@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: purple;
+  height: 100vh;
+  width: 100%;
+}
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imgs img{
+  display: flex;
+  max-height: 500px;
+  max-width: 600px;
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  margin: 0 auto;
+  transition: 0.3s;
+  animation: anime 3s ease;
+}
+@keyframes anime {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.newp{
+  text-align: center;
+  color: whitesmoke;
+  font-size: 2rem;
+  margin-top: 40px;
+}
+.App button {
+  height: 50px;
+  width: 50px;
+  font-size: 2rem;
+  background: paleturquoise;
+  border-radius: 5px;
+  position: absolute;
+  top: 50%;
+  cursor: pointer;
+  transition: 3s;
+}
+.App #nextBtn {
+  right: 20px;
+}
+.App #beforBtn {
+  left: 20px;
+}
